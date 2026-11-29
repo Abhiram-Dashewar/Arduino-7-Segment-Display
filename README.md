@@ -4,7 +4,7 @@ A simple Arduino Uno project that displays digits 0 to 9 on a seven-segment disp
 
 ## Project Preview
 
-![Arduino 7-Segment Display Circuit](7SegmentDisplay.png)
+![Arduino 7-Segment Display Circuit](7-SegmentDisplay.png)
 
 ## Features
 
